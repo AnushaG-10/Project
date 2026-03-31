@@ -1,0 +1,26 @@
+node_modules/
+server/node_modules/
+backend/node_modules/
+dist/
+build/
+.env
+.cache/
+coverage/
+npm-debug.log
+*.log
+
+# Python / ML
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+
+# ML model checkpoints / heavy files
+backend/model/cxr_caption_model/hf_trainer/
+*.pt
+*.pth
+*.bin
+*.ckpt
+backend/data/
+backend/model/cxr_caption_model/model.safetensors

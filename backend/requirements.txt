@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+transformers
+torch                # prefer a stable cpu or cuda wheel matching your machine
+pillow
+pandas
+scikit-learn
+tqdm
+evaluate
+bert-score
+spacy
+psutil
+python-multipart     # for file uploads
